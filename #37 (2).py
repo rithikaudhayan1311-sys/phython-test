@@ -1,0 +1,15 @@
+#37. count occurrence of each word in a sentence.
+
+sentence = input("Enter a sentence: ")
+
+words = sentence.split()
+
+count = {}
+
+for word in words:
+    if word in count:
+        count[word] += 1
+    else:
+        count[word] = 1
+
+print(count)

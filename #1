@@ -1,0 +1,7 @@
+#Write a Python program to print your name and age.
+
+name="Rithiga VR"
+age = 24
+print(f"name:{name}")
+print(f"age:{age}")
+
